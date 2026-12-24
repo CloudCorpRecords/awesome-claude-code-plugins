@@ -383,6 +383,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Companion Apps & Tools
 - [Onepilot](https://onepilotapp.com) — iOS app to SSH into remote servers and run Claude Code from your phone
+- [Xod](https://github.com/CloudCorpRecords/xod) — Desktop app that auto-approves Claude Code tool calls against a policy you set outside the model, so agents keep working without a human approving every step
 
 ### Knowledge Management
 - [bedrock](./plugins/bedrock)
